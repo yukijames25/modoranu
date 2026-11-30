@@ -1,0 +1,10 @@
+{
+  "name": "modoranu",
+  "version": "0.1.0",
+  "description": "経費精算の差し戻し（登録番号・税率ごとの税額・宛名・軽減税率の表示・二重申請など）を提出前に見つける 1 枚の HTML",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js"
+  }
+}
